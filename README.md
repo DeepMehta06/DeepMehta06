@@ -38,9 +38,3 @@
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DeepMehta06&theme=github" alt="Languages by commit" />
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DeepMehta06&theme=github&utcOffset=5.5" alt="Commits by hour" />
 </p>
-
-## Competitive Programming
-
-<p align="center">
-  <img width="60%" src="https://leetcard.jacoblin.cool/DeepM8906?theme=light&ext=activity" alt="LeetCode stats" />
-</p>
