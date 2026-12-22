@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="mailto:deepmehta2006@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/deep-mehta-857a09304">LinkedIn</a> ·
   <a href="https://leetcode.com/u/DeepM8906/">LeetCode</a>
 </p>
 
