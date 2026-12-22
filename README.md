@@ -9,8 +9,14 @@
 
 ## Experience
 
-- **ML Research Intern · IIRS, ISRO**: CNN-LSTM pipelines and causal discovery on atmospheric data, including aerosol-isotope relationships
-- **Research Intern · SPJIMR**: stochastic stock market simulation engine for a Spring Boot and React fintech platform (sub-16ms latency)
+**ML Research Intern · IIRS, ISRO**
+- Built atmospheric data pipelines over satellite lidar and HDF/NetCDF datasets
+- Studied aerosol-isotope links with PCMCI+, Granger causality and Transfer Entropy
+- Applied object detection ensembles to Mars dust storm imagery
+
+**Project Intern · SPJIMR**
+- Built a stock market simulator (Spring Boot, React, MySQL, Docker) for 500 NSE/BSE companies
+- Streamed live prices over WebSocket with sub-16ms latency, secured with JWT role-based access
 
 ## Stack
 
